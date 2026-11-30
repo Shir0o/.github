@@ -34,8 +34,12 @@ REPOS=(
   "bible-read|1|flutter|yes|Shir0o/bible-read"
   "cisa-campus-work-tracker|1|node|yes|Shir0o/cisa-campus-work-tracker"
   "bnpb|1|flutter|no|Shir0o/bnpb"
+  "cleaning-tracker|1|flutter|no|Shir0o/cleaning-tracker"
   "diary|1|flutter|no|Shir0o/diary"
+  "wave|1|flutter|no|Shir0o/wave"
   "idle-flame|1|flutter|no|Shir0o/idle-flame"
+  "tempo|1|flutter|no|Shir0o/tempo"
+  "budget|1|flutter|no|Shir0o/Budget"
   # Tier 2
   "csa|2|node|no|Shir0o/csa"
   "notes|2|eleventy|no|Shir0o/notes"
