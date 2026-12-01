@@ -56,6 +56,7 @@ REPOS=(
   "idle-flame|1|flutter|no|Shir0o/idle-flame"
   "tempo|1|flutter|no|Shir0o/tempo"
   "budget|1|flutter|no|Shir0o/Budget"
+  "mileage-tracker|1|node|no|Shir0o/mileage-tracker"
   # ── Tier 2 ──────────────────────────────────────────────────────────────────
   "csa|2|node|no|Shir0o/csa"
   "notes|2|eleventy|no|Shir0o/notes"
