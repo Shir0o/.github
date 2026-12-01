@@ -27,10 +27,10 @@ Define a verifiable check for each step (e.g., reproducing test, static check, o
 
 ## 5. CPU Conservation & CI Delegation
 
-- **Local gates are the static checks**: `flutter analyze`, `dart analyze`, `tsc --noEmit`, `eslint`, and formatting run locally; the full suite (`flutter test`, `npm test`, `pytest`, `jest`, `vitest`) is CI's job.
-- **A local test command names one file**: during TDD, run only the file that holds the seam, then push.
+- **No heavy local builds or full test suites**: Never run CPU/RAM-intensive builds or full suites locally (`./gradlew`, `gradle`, `flutter build`, `flutter test`, `xcodebuild`, `npm test`, `pytest`, `jest`, `vitest`, `cargo build`) unless the user explicitly asks for a local artifact. Push to a PR and let GitHub CI validate.
+- **Local gates are lightweight static checks only**: `flutter analyze`, `dart analyze`, `tsc --noEmit`, `eslint`, and formatting may run locally; during TDD, a local test command names at most one test file, then push.
 - **CI is the gate**: push the branch, open the PR, watch `gh pr checks <pr> --watch`, and fix from the failing job log.
-- **Sequential heavy tasks**: Chain any required local builds or code generators sequentially (`cmd1 && cmd2`).
+- **Sequential heavy tasks**: If the user explicitly requests local builds or code generators, chain them sequentially (`cmd1 && cmd2`) rather than running in parallel.
 
 ## 6. Legal & Regulatory Compliance
 
