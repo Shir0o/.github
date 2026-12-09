@@ -33,11 +33,7 @@ Define a verifiable check for each step (e.g., reproducing test, static check, o
 - **CI is the gate**: push the branch, open the PR, watch `gh pr checks <pr> --watch`, and fix from the failing job log.
 - **Sequential heavy tasks**: If the user explicitly requests local builds or code generators, chain them sequentially (`cmd1 && cmd2`) rather than running in parallel.
 
-## 6. Legal & Regulatory Compliance
-
-Before adding user sign-ups (COPPA), analytics/session replay (CIPA), emails (CAN-SPAM), subscriptions (CA ARL), external web fonts, or user uploads (DMCA), read and enforce [legal-compliance.md](https://github.com/Shir0o/.github/blob/main/docs/standards/legal-compliance.md).
-
-## 7. Multi-Repo & Environment Conventions
+## 6. Multi-Repo & Environment Conventions
 
 - **Organization Standards**: Canonical templates, rulesets, and DevOps tooling live at `~/.github-repo/` (not `~/.github/`).
 - **Waiting**: start the watch (`gh pr checks <pr> --watch`, `gh run watch`, or a background task), end the turn, and resume on the completion wakeup. Silence is the default until it arrives.
